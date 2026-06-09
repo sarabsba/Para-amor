@@ -1,1 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para a𝓜or 💗</title>
 
+<style>
+body{
+  margin:0;
+  background:linear-gradient(#fff8f3,#ffeef5);
+  font-family:Georgia,serif;
+}
+
+.portada{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.sobre{
+  background:white;
+  padding:30px;
+  border-radius:25px;
+  text-align:center;
+  box-shadow:0 0 20px rgba(0,0,0,.15);
+}
+
+.sobre h1{
+  color:#c76c8c;
+}
+
+.icono{
+  font-size:90px;
+  cursor:pointer;
+}
+
+.carta{
+  display:none;
+  max-width:800px;
+  margin:30px auto;
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  line-height:1.9;
+  color:#7d4f61;
+  white-space:pre-line;
+  box-shadow:0 0 20px rgba(0,0,0,.1);
+}
+
+.final{
+  text-align:center;
+  font-size:32px;
+  margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="portada" id="portada">
+  <div class="sobre">
+    <h1>🌷 Para mi amor 💗🌷</h1>
+    <div class="icono" onclick="abrirCarta()">💌</div>
+    <p>Toca la carta para abrirla 💗</p>
+  </div>
+</div>
+
+<div class="carta" id="carta">
+
+🌷 Mi amor 🌷
+
+Amor te escribo esto porque quiero que sepas de la forma más sincera posible lo muchísimo que te amo.
+
+Llegaste a mi vida cuando menos lo esperaba y no cambiaría ese día por nada del mundo. No sabía que desde ese día mi vida cambiaría por completo.
+
+Me das una paz mental increíble y contigo aprendí lo que es amar de verdad, sin miedos ni dudas.
+
+Me quitas todo el estrés que llevo y me siento la chica más protegida del mundo gracias a ti, mi amor.
+
+Eres mi novio, el mejor novio del mundo, el más consentidor. Te adoro muchísimo.
+
+Me encantan nuestras risas, nuestras conversaciones por el día y por la noche y las cosas que hacemos cuando estamos solos.
+
+Tienes un corazón súper bonito. No quiero que cambies nunca, mi amor.
+
+Ante mis ojos eres perfecto por dentro y por fuera.
+
+Me vuelve loca tu voz tan masculina, tus hombros, tu espalda y tus lunares.
+
+Quiero que sepas lo muchísimo que me atraes, y ni con todas las palabras del mundo podre expresarte el deseo tan grande que te tengo y las ganas que siempre tengo de estar contigo.
+
+Me encanta cuando me pides mimos porque estás cansado y amo tratarte como a un bebé.
+
+Quiero que te quede muy claro que no veo mi futuro sin ti. Yo no me puedo imaginar mi vida si no estás tú.
+
+Cuando pienso de aquí a diez años te veo conmigo. Me muero de ganas de cumplir mis metas a tu lado porque sé que siempre me vas a apoyar.
+
+Contigo lo tengo todo y lo quiero todo.
+
+Aunque las cosas a veces se pongan difíciles, yo elijo quedarme a tu lado siempre.
+
+Gracias por tu paciencia conmigo, por no querer verme llorar nunca y por regalarme tu tiempo. En serio, lo valoro muchísimo.
+
+Gracias por hacerme sonreír desde el primer día que hablamos.
+
+No perdimos nuestra chispa y me alegra muchísimo que después de todo ese tiempo pudimos conectar tan fácilmente, mi vida🫶🏻🫶🏻
+
+𝓜🌷
+
+<div class="final">
+𝓣𝓮 𝓪𝓜𝓸, 𝓶𝓲 𝓿𝓲𝓭𝓪 💗🌷
+</div>
+
+</div>
+
+<script>
+function abrirCarta(){
+
+  const emojis = ["🌸","✨","💗"];
+
+  for(let i=0;i<50;i++){
+
+    let e=document.createElement("div");
+
+    e.innerText=emojis[Math.floor(Math.random()*emojis.length)];
+
+    e.style.position="fixed";
+    e.style.left="50%";
+    e.style.top="50%";
+    e.style.fontSize=(22+Math.random()*18)+"px";
+    e.style.zIndex="9999";
+
+    let x=(Math.random()-0.5)*900;
+    let y=(Math.random()-0.5)*900;
+
+    e.animate([
+      {
+        transform:"translate(-50%,-50%)",
+        opacity:1
+      },
+      {
+        transform:`translate(${x}px,${y}px)`,
+        opacity:0
+      }
+    ],{
+      duration:1200,
+      easing:"ease-out"
+    });
+
+    document.body.appendChild(e);
+
+    setTimeout(()=>{
+      e.remove();
+    },1200);
+  }
+
+  setTimeout(()=>{
+    document.getElementById("portada").style.display="none";
+    document.getElementById("carta").style.display="block";
+  },700);
+}
+</script>
+
+</body>
+</html>
